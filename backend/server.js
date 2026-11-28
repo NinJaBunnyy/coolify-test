@@ -19,4 +19,4 @@ app.get("/api/visits", async (_req, res) => {
   res.json(rows[0]);
 });
 
-app.listen(process.env.PORT || 3000, "0.0.0.0");
+app.listen(process.env.PORT || 5000, "0.0.0.0");
