@@ -3,7 +3,7 @@ import cors from "cors";
 import pg from "pg";
 
 const app = express();
-app.use(cors());
+app.use(cors({ origin: process.env.CORS_ORIGIN || true }));
 app.use(express.json());
 
 const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
